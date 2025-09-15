@@ -1,0 +1,50 @@
+﻿<link rel="stylesheet" href="~/css/style.css" />
+
+
+<h1 id="h1">Registration Page</h1>
+<form>
+    <label>Email:</label>
+    <input id="email" name="email" type="email" placeholder="name@mail.com " onmouseover="showHint('Enter your email')" required />
+
+    <label>First Name:</label>
+    <input id="FName" name="FName" type="text" placeholder="Enter Your First Name" onmouseover="showHint('Enter your first name')" required />
+
+    <label>Last Name:</label>
+    <input id="LName" name="LName" type="text" placeholder="Enter Your Last Name" onmouseover="showHint('Enter your last name')" required />
+
+    <label>Password:</label>
+    <input id="password" name="password" type="password" placeholder="Enter Your Password" onmouseover="showHint('Enter your Password')" required />
+
+    <label>City:</label>
+    <select id="city" name="city" required>
+        <option value="Amman">Amman</option>
+        <option value="Zarqa">Zarqa</option>
+        <option value="Irbid">Irbid</option>
+        <option value="Salt">Salt</option>
+        <option value="Aqaba">Aqaba</option>
+    </select>
+
+    <label>Gender:</label>
+    <div class="radio-group">
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+    </div>
+
+    <label>Study level:</label>
+    <div class="checkbox-group">
+        <label><input type="checkbox" name="study_level" value="BA"> BA</label>
+        <label><input type="checkbox" name="study_level" value="Master"> Master</label>
+        <label><input type="checkbox" name="study_level" value="PhD"> PhD</label>
+    </div>
+
+    <button id="saveBtn" type="submit" onclick="changeBackground()">Save</button>
+</form>
+<script>
+    function changeBackground() {
+        document.body.style.backgroundColor = "aqua";
+    }
+        function showHint(message) {
+        alert(message);
+    }
+
+</script>
